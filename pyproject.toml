@@ -44,7 +44,7 @@ disl = "docker_image_size_limit:main"
 python = "^3.10"
 
 docker = ">=7.2.0"
-humanfriendly = ">=4.18,<11.0"
+humanfriendly = ">=10.1,<11.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest-cov = "^7.1"
